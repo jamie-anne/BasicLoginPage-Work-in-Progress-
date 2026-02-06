@@ -1,0 +1,68 @@
+  
+  
+  body {
+    margin: 2rem;
+    background: #fafafa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  /* Hide all checkboxes */
+  input[type="checkbox"] {
+    display: none;
+  }
+
+  /* Thumbnail images */
+  .thumbnail {
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    overflow: hidden;
+    display: inline-block;
+    transition: transform 0.3s ease;
+  }
+  .thumbnail img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  /* Overlay covering full screen */
+  .overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 20, 20, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1000;
+  }
+
+  /* Show overlay when related checkbox checked */
+  #toggle1:checked ~ #overlay1,
+  #toggle2:checked ~ #overlay2,
+  #toggle3:checked ~ #overlay3,
+  #toggle4:checked ~ #overlay4 {
+    display: flex;
+  }
+
+  /* Enlarged image inside overlay */
+  .overlay img {
+    max-width: 90vw;
+    max-height: 90vh;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255 255 255 / 0.3);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  .overlay img:active {
+    transform: scale(0.97);
+  }

@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Miniver&display=swap');
+
+*{
+    margin:0;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: Merriweather, sans-serif;
+    /*font-family: "Inter", sans-serif;*/
+}
+:root{
+    /*  Colors */
+   --back-color: #1e1e1e;
+   --white-color:#fff;
+   --primary-text: #ffffff;
+   --high-color: #D600F7;
+}
+body{
+    background-color: var(--back-color);
+}
+
+
+.hero-section{
+    box-shadow: 0 0px 30px var(--high-color);
+    padding: 20px;
+    margin:100px;
+    border: 1px solid var(--high-color);
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color:var(--back-color);
+}
+
+h1{
+    margin-top: 30px;
+    font-size: 70px;
+    margin-bottom: 5px;
+   font-family: 'Times New Roman', Times, serif;
+    color: var(--white-color);
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color:var(--white-color);
+    margin-bottom: 50px;
+}
+
+button  {
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 20px;
+    width: 30%;
+    height: 40px;
+    background-color:var(--high-color);
+    border-radius: 15px;
+    color: var(--white-color);
+    font-weight: 300;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.1s ease;
+    margin-bottom: 20px;
+  }
+
+  button:hover {
+    background-color: #0093a8;
+    box-shadow: 0 6px 16px rgba(0, 147, 168, 0.8);
+  }
+
+  .colored-line{
+    margin-bottom: 60px;
+      width: 450px;
+      height: 4px;
+      background-color:var(--high-color);
+      border-radius: 2px;
+      margin-left:400px;
+    }

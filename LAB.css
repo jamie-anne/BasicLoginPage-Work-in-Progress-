@@ -1,0 +1,58 @@
+
+.register, .login{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-left: 600px;
+    border: solid 1px rgba(0, 0, 0, 0.167);
+    padding: 1px;
+    height: 300px;
+    width: 335px;
+    box-shadow: 0 4px 8px rgba(148, 136, 152, 0.745);
+    border-radius: 20px;
+}
+
+.registered {
+    display: flex;
+    flex-direction: column; 
+    text-align: center;
+    align-items: center; 
+   
+    margin-top: 30px;
+    padding: 20px;
+    margin-left: 500px;
+    border: solid 1px rgba(0, 0, 0, 0.167);
+    height: 500px;
+    width: 500px;
+    box-shadow: 0 4px 8px rgba(148, 136, 152, 0.745);
+    border-radius: 20px;
+}
+
+.title_register{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#studentInfo {
+    
+    margin-top: 20px;
+    color: green;
+    text-align: center;
+}
+
+.button_register, .button_login, .button_registered{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.age_input{
+    margin-left: 12px;
+}
+
+.email_input , .age_input{
+    margin-top: 5px;
+}

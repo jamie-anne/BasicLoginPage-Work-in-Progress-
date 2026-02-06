@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<form action="index.php" method="POST" entype="multipart/form-data">
+
+    <label for="username"> username: </label>
+    <input type="text" id="username" placeholder="username" minlength="6" maxlength="10" required>
+<br>
+    <label for="password" >password: </label>
+    <input type="password" id="password" placeholder="password" minlength="5" maxlength="10" required>
+<br>
+    <label for="email">email: </label>
+    <input type="email" id="email" placeholder="jamiebanjola@gmail.com" required>
+<br>
+    <label for="phone">phone #: </label>
+    <input type="tel" id="phone" placeholder="1234-567-8910" pattern = [0-9]{4}-[0-9]{3}-[0-9]{4}" required> 
+<br>
+    <label for="bday">birthday: </label>
+    <input type="date" id="bday" 
+<br>
+<br>
+
+
+<p>How many siblings do you have?</p>
+    <label for="quan">quantity:</label>
+    <input type="number" id="quan" minlength="0" value="1">
+<br>
+<label for="title">title:</label>
+<input type="radio" id="Ms." value="Ms." name="title">
+<label for="Ms.">Ms.</label>
+
+<input type="radio" id="Mrs." value="Mrs." name="title">
+<label for="Mrs.">Mrs.</label>
+
+<input type="radio" id="Mr." value="Mr." name="title">
+<label for="Mr.">Mr.</label>
+<br>
+
+<label for="payment">payment</label>
+<select>
+<option value="Gcash">Gcash</option>
+<option value="Card">Card</option>
+<option value="Home Credit">Home Credit</option>
+</select>
+<br>
+<label for="subscibe">subscibe</label>
+<input type="checkbox" id="subscibe">
+<br>
+<label for="comment">comment</label>
+<textarea id="comment" rows="3" cols=30"></textarea>
+<br>
+<label for="file">file</label>
+<input type="file" id="file" accept="image/png, image/jpeg">
+<br>
+<br>
+    <input type="reset">
+    <input type="submit">
+
+
+
+</form>
+
+</body>
+</html>

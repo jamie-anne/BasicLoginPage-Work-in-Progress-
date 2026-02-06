@@ -1,0 +1,228 @@
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Jamie's Website</title>
+   <link rel="icon" type="image/japeg" href="IMAGES/jam.jpg">
+</head>
+<body>
+    <h1>WELCOME!</h1>
+    <h3>"Nothing worth having comes easy"</h3>
+    <h4>Have a good day!</h4>
+    <hr>
+    <a href="POEM.html">poem </a> <br>
+    <br>
+    <img src="IMAGES/jam.jpg" width="200">
+    <p>Lorem ipsum dolor <i>sit</i> amet consectetur adipisicing elit. <u>num</u> optio minus dolorum ad, dolores reprehenderit asperiores omnis <mark style="background-color: lavender;">tempora</mark> expedita sit excepturi minima voluptatibus hic <b>libero</b> aut neque animi sapiente sed.</p>
+    <hr>
+    <h3>My Chart</h3>
+    <table border="2">
+        <tr>
+            <th width="100">Looks</th>
+            <th width="100">Personality</th>
+            <th width="100">Intelligence</th>
+            <th width="100">Athletic</th>
+        </tr>
+        <tr align="center">
+            <td>90</td>
+            <td>95</td>
+            <td>85</td>
+            <td>75</td>
+        </tr>
+    </table>
+<br>
+    <a href="POEM.html">
+     <button> Click</button>
+    </a>
+    <br>
+    <hr>
+<footer>
+    author: Jamie Anne Banjola <br>
+    &copy;Copyright Reserved<br>
+    <a href="mailto:audarjamie@gmail.com"> audarjamie@gmail.com</a>
+
+</footer>
+
+
+</body>
+</html>
+
+message.style.color = "green";
+    message.innerText = "Form submitted successfully!";
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Portal Web App</title>
+    <link rel="stylesheet" href="inyo.css">
+</head>
+<body>
+    <h2>Student Portal</h2>
+    <div id="error" style="color:red;"></div>
+    <div id="message" style="color:green;"></div>
+
+    <!-- Registration Form -->
+    <h3>Register</h3>
+    <div>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+    </div>
+
+    <div>
+        <label for="age">Age</label>
+        <input type="text" id="age" name="age">
+    </div>
+
+    <div>
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email">
+    </div>
+
+    <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password">
+    </div>
+
+    <div>
+        <button type="submit" id="registerBtn" onclick="registerStudent()">Register</button>
+    </div>
+
+    <!-- Login Section -->
+    <h3>Login</h3>
+    <div>
+        <label for="loginEmail">Email</label>
+        <input type="text" id="loginEmail">
+    </div>
+    <div>
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword">
+    </div>
+    <div>
+        <button id="loginBtn" onclick="login()">Login</button>
+    </div>
+
+    <hr>
+
+    <!-- Student Features -->
+    <h3>Student Features</h3>
+    <button onclick="viewStudents()">View All Students</button>
+    <br><br>
+    <input type="text" id="searchName" placeholder="Search by name" onkeyup="searchStudent()">
+    <div id="studentList"></div>
+
+    <script>
+        let students = []; // Array to store student records
+
+        function registerStudent() {
+            let messages = [];
+            let name = document.getElementById("name");
+            let age = document.getElementById("age");
+            let email = document.getElementById("email");
+            let password = document.getElementById("password");
+            let errorDiv = document.getElementById("error");
+            let messageDiv = document.getElementById("message");
+
+            errorDiv.innerText = "";
+            messageDiv.innerText = "";
+
+            // Validation
+            if (name.value.trim() === "") {
+                messages.push("Name is required.");
+            }
+            if (isNaN(age.value) || age.value < 15 || age.value > 100) {
+                messages.push("Age must be a number between 15 and 100.");
+            }
+            let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if (!email.value.match(emailPattern)) {
+                messages.push("Invalid email format.");
+            }
+            if (password.value.length < 6) {
+                messages.push("Password must be at least 6 characters.");
+            }
+
+            if (messages.length > 0) {
+                errorDiv.innerText = messages.join(" ");
+            } else {
+                let student = {
+                    name: name.value,
+                    age: age.value,
+                    email: email.value,
+                    password: password.value
+                };
+                students.push(student);
+                messageDiv.innerText = "Registration successful!";
+                name.value = "";
+                age.value = "";
+                email.value = "";
+                password.value = "";
+            }
+        }
+
+        function login() {
+            let email = document.getElementById("loginEmail").value;
+            let password = document.getElementById("loginPassword").value;
+            let messageDiv = document.getElementById("message");
+            let errorDiv = document.getElementById("error");
+            errorDiv.innerText = "";
+            messageDiv.innerText = "";
+
+            try {
+                let found = students.find(
+                    s => s.email === email && s.password === password
+                );
+
+                if (found) {
+                    messageDiv.innerText = `Welcome, ${found.name}! You are ${found.age} years old.`;
+                } else {
+                    errorDiv.innerText = "Invalid email or password.";
+                }
+            } catch (err) {
+                errorDiv.innerText = "An unexpected error occurred: " + err.message;
+            }
+        }
+
+        function viewStudents() {
+            let listDiv = document.getElementById("studentList");
+            listDiv.innerHTML = "";
+            if (students.length === 0) {
+                listDiv.innerHTML = "No registered students.";
+                return;
+            }
+
+            let listHTML = "<ul>";
+            for (let i = 0; i < students.length; i++) {
+                listHTML += `<li>${students[i].name} - Age: ${students[i].age} - Email: ${students[i].email}</li>`;
+            }
+            listHTML += "</ul>";
+            listDiv.innerHTML = listHTML;
+        }
+
+        function searchStudent() {
+            let searchValue = document.getElementById("searchName").value.toLowerCase();
+            let listDiv = document.getElementById("studentList");
+            listDiv.innerHTML = "";
+
+            let filtered = students.filter(student =>
+                student.name.toLowerCase().includes(searchValue)
+            );
+
+            if (filtered.length === 0) {
+                listDiv.innerHTML = "No matching students found.";
+                return;
+            }
+
+            let listHTML = "<ul>";
+            for (let i = 0; i < filtered.length; i++) {
+                listHTML += `<li>${filtered[i].name} - Age: ${filtered[i].age} - Email: ${filtered[i].email}</li>`;
+            }
+            listHTML += "</ul>";
+            listDiv.innerHTML = listHTML;
+        }
+    </script>
+</body>
+</html>
+
+
+
+

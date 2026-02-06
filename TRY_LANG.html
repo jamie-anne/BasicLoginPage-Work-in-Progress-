@@ -1,0 +1,89 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Shopping</title>
+</head>
+<body>
+    <h2>Shopping Page</h2>
+
+    <p>Apple - $5 
+        <button onclick="addToCart(5)">Add to Cart</button>
+    </p>
+    <p>Banana - $3 
+        <button onclick="addToCart(3)">Add to Cart</button>
+    </p>
+    <p>Orange - $4 
+        <button onclick="addToCart(4)">Add to Cart</button>
+    </p>
+
+    <hr>
+
+    <h3>Your Cart</h3>
+    <p>Total: $<span id="total">0</span></p>
+
+    <button onclick="buy()">Buy Now</button>
+    <p id="message"></p>
+
+    <script>
+        let total = 0;
+
+        function addToCart(price) {
+            total += price;
+            document.getElementById("total").innerText = total;
+        }
+
+        function buy() {
+            let message = document.getElementById("message");
+            if (total === 0) {
+                message.style.color = "red";
+                message.innerText = "Your cart is empty!";
+            } else {
+                message.style.color = "green";
+                message.innerText = "You bought items worth $" + total;
+                total = 0;
+                document.getElementById("total").innerText = total;
+            }
+        }
+    </script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>MY SHOP</h1>
+    <div id="productList"></div>
+    <br>
+   <h1>MY CART</h1>
+    <div id="cartList"></div>
+    <h1>TOTAL</h1>
+    <div id="total"></div>
+    <br>
+    <br>
+    <br>
+    <hr>
+    <form onsubmit="return validateForm()">
+        <p id="message"></p>
+        <label id="Username">Full name: </label><br>
+        <input type="text" id="name" name="name" minlength="3" required><br>
+        <label id="email">Email: </label><br>
+        <input type="email" id="email" name="email" required><br>
+        <label id="address">Address: </label><br>
+        <input type="text" id="address" name="address" minlength="10" required><br>
+        <label id="credit">Credit Card Number: </label><br>
+        <input type="text" id="credit" name="credit" minlength="16" maxlength="16" required><br>
+        <br>
+        <br>
+        <label>Total price:</label>
+        <div id="display"></div>
+        <button type="submit" id="buyButton">BUY NOW</button>
+
+    </form>
+    <script src="TRY_LANG.js"></script>
+</body>
+</html>

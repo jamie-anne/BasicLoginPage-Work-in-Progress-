@@ -1,0 +1,67 @@
+
+/*  
+
+body {
+ 
+  height: 100vh; full height of screen 
+  margin: 0;
+}
+
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5em;
+}
+.right{
+    margin-left:15%;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:black;
+}
+.vs{
+    color:red;
+}
+.but{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:2%;
+}
+.reset{
+    margin-left: 8%;
+    margin-right: 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     font-size: 2em;
+}
+.rb,.rbm{
+    font-size: 2em;
+    margin-left: 2%;      
+}
+.lb,.lbm{
+    font-size: 2em;
+     margin-left: 2%;      
+}
+
+*/
+input {
+  border: 1px solid #000; /* black border */
+}
+
+/* error state */
+input.error {
+  border-color: red;
+  background-color: #fff5f5;
+}
+
+/* keep red even when focused */
+input.error:focus {
+  border-color: red;
+  outline: none;
+  box-shadow: 0 0 3px red;
+}

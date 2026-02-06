@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <<link rel="stylesheet" href="ordering_system.css">
+</head>
+<body>
+    <div class="whole_container">
+        <br>
+        <br>
+        <br>
+        <label>=============== MENU ===============</label>
+        <br>
+        <label>Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Price&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quantity</label>
+        <br>
+        <label for="check">1. Burger&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Php 30</label>
+        <input type="checkbox" id="check1">
+        <input type="number" id="q1" min="0" value="0">
+        <br>
+        <label for="check">2. Fries&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Php 20</label>
+        <input type="checkbox" id="check2">
+        <input type="number" id="q2" min="0" value="0">
+        <br>
+        <label for="check">3. Pizza&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Php 60</label>
+        <input type="checkbox" id="check3">
+        <input type="number" id="q3" min="0" value="0">
+        <br>
+        <label for="check">4. Shawarma&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Php 50</label>
+        <input type="checkbox" id="check4">
+        <input type="number" id="q4" min="0" value="0">
+        <br>
+        <label for="check">5. Taco&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Php 50</label>
+        <input type="checkbox" id="check5">
+        <input type="number" id="q5" min="0" value="0">
+        <br>
+        <label for="check">6. Mango Float&nbsp;&nbsp;&nbsp;&nbsp;Php 50</label>
+        <input type="checkbox" id="check6">
+        <input type="number" id="q6" min="0" value="0">
+        <br>
+        <label for="check">7. Coke Float&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Php 50</label>
+        <input type="checkbox" id="check7">
+        <input type="number" id="q7" min="0" value="0">
+        <br>
+        <br>
+        <button id="Order_Button">Order</button>
+        <button id="Clear_Button">Clear</button>
+        <button id="Update_Button">Update</button>
+        <br>
+        <br>
+        <label id="receipt"></label>
+        <p id="order1"></p>
+        <p id="order2"></p>
+        <p id="order3"></p>
+        <p id="order4"></p>
+        <p id="order5"></p>
+        <p id="order6"></p>
+        <p id="order7"></p>
+        <p id="line"></p>
+
+        <p id="total"></p>
+        <p id="vat"></p>
+        <p id="total_vat"></p>
+        <p id="discount"></p>
+        <p id="final_amount"></p>
+        <p id="linee"></p>
+</div>
+    <script src="ordering_system.js"></script>
+</body>
+</html>

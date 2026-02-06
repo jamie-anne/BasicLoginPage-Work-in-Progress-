@@ -1,0 +1,175 @@
+body{
+    height: 100vh; 
+    margin: 0;
+}
+
+
+
+.label{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inputs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.result {
+    width: 300px;     
+    height: 70px;      
+    font-size: 40px;   
+    padding: 8px 12px; 
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+.first_row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 10px;
+}
+.seven{
+    width: 80px;     
+    height: 50px;      
+    font-size: 16px;   
+}
+.eight{
+     width: 80px;     
+    height: 50px;   
+    font-size: 16px;   
+}
+.nine{
+     width: 80px;     
+    height: 50px;     
+    font-size: 16px;   
+}
+.divide{
+     width: 80px;     
+    height: 50px;    
+    font-size: 16px;   
+}
+
+.second_row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 10px;
+}
+.four{
+     width: 80px;     
+    height: 50px;    
+    font-size: 16px;   
+}
+.five{
+     width: 80px;     
+    height: 50px;    
+    font-size: 16px;   
+}
+.six{
+     width: 80px;     
+    height: 50px;     
+    font-size: 16px;   
+}
+.times{
+    width: 80px;     
+    height: 50px;      
+    font-size: 16px;   
+}
+
+.third_row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 10px;
+
+}
+.one{
+    width: 80px;     
+    height: 50px;     
+    font-size: 16px;   
+}
+.two{
+     width: 80px;     
+    height: 50px;    
+    font-size: 16px;   
+}
+.three{
+    width: 80px;     
+    height: 50px;     
+    font-size: 16px;   
+}
+.minus{
+    width: 80px;     
+    height: 50px;    
+    font-size: 16px;   
+}
+
+.fourth_row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 10px;
+}
+.clear{
+    width: 80px;     
+    height: 50px;     
+    font-size: 16px;   
+}
+.zero{
+    width: 80px;     
+    height: 50px;    
+    font-size: 16px;   
+}
+.delete{
+    width: 80px;     
+    height: 50px;      
+    font-size: 16px;   
+}
+.plus{
+    width: 80px;     
+    height: 50px;    
+    font-size: 16px;   
+}
+
+.fifth_row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 10px;
+}
+.equals{
+    width: 170px;     
+    height: 50px;    
+    font-size: 16px;  
+    margin-bottom: 30px;
+}
+
+.border{
+    width: 400px;
+    border: 2px solid rgb(92, 5, 92);   
+    border-radius: 5%;
+}
+.borders{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.result {
+    width: 300px;     
+    height: 70px;      
+    font-size: 40px;   
+    padding: 8px 12px; 
+    margin-bottom: 40px;
+    margin-top: 20px;
+    text-align: right;
+    border: 2px solid rgb(92, 5, 92);
+}

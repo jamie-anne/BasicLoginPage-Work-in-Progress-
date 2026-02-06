@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal Web App</title>
+    <link rel="stylesheet" href="LAB.css">
+</head>
+<body>
+        <div class="title_register"><h1>STUDENT PORTAL WEB APP</h1></div>
+
+        <div class="register">
+        <form onsubmit="return register(event)">
+            <h2>Register</h2>
+            <p id="registerMessage" style="color: red;"></p>
+            <label>Name:</label>
+            <input type="text" id="name"><br>
+            <label>Age:</label>
+            <input type="text" id="age" class="age_input"><br>
+            <label>Email:</label>
+            <input type="text" id="email" class="email_input"><br><br>
+            <div class="button_register"><button type="submit">REGISTER</button></div>
+        </form>
+    </div>
+    <br>
+    
+    <div class="login">
+    <form onsubmit="return login(event)">
+        <h2>Login (Enter Name Only)</h2>
+        <p id="loginMessage" style="color: red;"></p>
+        <label>Name:</label>
+        <input type="text" id="loginName"><br><br>
+        <div class="button_login"><button type="submit">LOGIN</button></div>
+    </form>
+    </div>
+    <br>
+    
+
+    <div class="registered">
+    <form onsubmit="return search(event)">
+        <h2>Search Registered Student</h2>
+        <p id="searchMessage" style="color: red;"></p>
+        <label>Enter Student Name:</label><br>
+        <input type="text" id="searchName"><br><br>
+        <div class="button_registered"><button type="submit">SEARCH</button></div>
+    </form>
+    <br>
+    <div id="studentInfo" style="margin-top:10px; color: green;"></div>
+    </div>
+    <br>
+    <br>
+    
+    <script src="LAB.js"></script>
+</body>
+</html>
